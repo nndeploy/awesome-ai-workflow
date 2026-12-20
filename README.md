@@ -46,3 +46,4 @@ A curated list of awesome open source AI workflow.
 - [airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
 
 - [nndeploy](https://github.com/nndeploy/nndeploy) - A Workflow-based Multi-platform AI Inference and Deployment Framework
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
